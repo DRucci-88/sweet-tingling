@@ -1,4 +1,4 @@
-# Sweet Tingling's Room: site
+# Sweet Tingling Bedroom: site
 
 three.js r170 from the jsDelivr CDN, no build step. Open `index.html` through a local server (not `file://`).
 
@@ -18,7 +18,7 @@ npx -y http-server C:\le\3d\sweet-tingling\web -p 8092 -c-1
 | `assets/` | `room.glb` (Draco), `bake-day.jpg` / `bake-night.jpg` (4K), `-2k` copies for phones |
 | `tools/photo_picks.json` | Which archive photos go where, with captions |
 | `tools/build_photos.py` | Regenerates `photos/` + `photos.js` from the archive |
-| `tools/vault.mjs` | Seals photos + words for public hosting |
+| `tools/vault.mjs` | Optional: seals photos + words behind a lock screen (not used; the live site is public) |
 
 ## Change the words or photos
 
