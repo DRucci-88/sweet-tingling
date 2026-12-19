@@ -245,6 +245,351 @@ export const PHOTOS = {
   "h": 4032,
   "date": "2026-07-22"
  },
+ "2026-07-05_213834_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-05"
+ },
+ "2026-07-05_213914_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-05"
+ },
+ "2026-07-06_003747_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-06"
+ },
+ "2026-07-20_121843_vilo": {
+  "w": 2268,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_121945_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_121949_vilo": {
+  "w": 2268,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_122649_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_122650_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_122715_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_122857_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_122858_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_123320_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_123531_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124004_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124118_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124126_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124629_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124649_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124701_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124802_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124804_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124845_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124925_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_124942_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125012_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125018_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125256_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125301_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125349_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125400_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125540_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125544_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125652_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125709_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125732_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125745_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_125900_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_130002_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_130049_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_134713_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_134713_vilo-2": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_134715_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_134802_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_141725_vilo": {
+  "w": 9280,
+  "h": 6960,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_141725_vilo-film": {
+  "w": 4704,
+  "h": 6054,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_154842_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_154848_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_154915_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_154918_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_155026_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_155027_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_155708_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_155909_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_155914_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160012_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160112_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160216_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160804_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160833_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_160846_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_141815_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_162704_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_172930_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173231_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173241_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173411_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173432_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173550_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
+ "2026-07-20_173613_vilo": {
+  "w": 3024,
+  "h": 4032,
+  "date": "2026-07-20"
+ },
  "2025-11-24_114532_bwi": {
   "w": 2268,
   "h": 4032,
@@ -1650,6 +1995,420 @@ export const SETS = {
   }
  ],
  "trips": [
+  {
+   "id": "2026-07-05_213834_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "Two hands, two rings"
+  },
+  {
+   "id": "2026-07-05_213914_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "Ring check on the escalator"
+  },
+  {
+   "id": "2026-07-06_003747_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "It's real now"
+  },
+  {
+   "id": "2026-07-20_121843_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_121945_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "Under the tree by the lake"
+  },
+  {
+   "id": "2026-07-20_121949_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122649_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122650_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122715_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122857_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "A little head pat"
+  },
+  {
+   "id": "2026-07-20_122858_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_123320_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "The easiest conversation"
+  },
+  {
+   "id": "2026-07-20_123531_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124004_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124118_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "A stroll with the umbrella"
+  },
+  {
+   "id": "2026-07-20_124126_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124629_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124649_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124701_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124802_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124804_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124845_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Our little house"
+  },
+  {
+   "id": "2026-07-20_124925_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124942_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125012_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Knock knock, it's me"
+  },
+  {
+   "id": "2026-07-20_125018_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125256_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125301_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Down on one knee"
+  },
+  {
+   "id": "2026-07-20_125349_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125400_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125540_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Looking at our future home"
+  },
+  {
+   "id": "2026-07-20_125544_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125652_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125709_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125732_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125745_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125900_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Home, someday"
+  },
+  {
+   "id": "2026-07-20_130002_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Right where we belong"
+  },
+  {
+   "id": "2026-07-20_130049_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_134713_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_134713_vilo-2",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "No music, just leaves"
+  },
+  {
+   "id": "2026-07-20_134715_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "Arms up, hearts full"
+  },
+  {
+   "id": "2026-07-20_134802_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "One more twirl"
+  },
+  {
+   "id": "2026-07-20_141725_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "red-string",
+   "caption": "Connected"
+  },
+  {
+   "id": "2026-07-20_141725_vilo-film",
+   "trip": "vilo-prewed-2026",
+   "stop": "red-string",
+   "caption": "Meant to be"
+  },
+  {
+   "id": "2026-07-20_154842_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "Our tree"
+  },
+  {
+   "id": "2026-07-20_154848_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_154915_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "I'll hold the umbrella"
+  },
+  {
+   "id": "2026-07-20_154918_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155026_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "Shade for my bride-to-be"
+  },
+  {
+   "id": "2026-07-20_155027_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155708_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Laughing on the grass"
+  },
+  {
+   "id": "2026-07-20_155909_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155914_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Knees touching, plans growing"
+  },
+  {
+   "id": "2026-07-20_160012_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160112_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Face to face"
+  },
+  {
+   "id": "2026-07-20_160216_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160804_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": "Veil, shoes and lilies"
+  },
+  {
+   "id": "2026-07-20_160833_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160846_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": "The clear umbrella"
+  },
+  {
+   "id": "2026-07-20_141815_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_162704_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The Vilo boat on the lake"
+  },
+  {
+   "id": "2026-07-20_172930_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173231_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173241_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The fountain path"
+  },
+  {
+   "id": "2026-07-20_173411_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173432_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173550_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The white house at dusk"
+  },
+  {
+   "id": "2026-07-20_173613_vilo",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "Golden hour, end of a perfect day"
+  },
   {
    "id": "2025-11-24_114532_bwi",
    "trip": "banyuwangi-2025",
@@ -3064,6 +3823,6 @@ export const SLOTS = {
  "Pic_F01": "2025-11-29_135116_beach-cafe",
  "Pic_F02": "2026-09-10_wa0070",
  "Pic_Phone": "2026-09-06_wa0001",
- "Pic_T01": "2025-11-28_163229_bwi",
+ "Pic_T01": "2026-07-20_125301_vilo",
  "Pic_T02": "2025-11-27_061209_bwi"
 };

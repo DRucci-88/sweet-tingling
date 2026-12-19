@@ -63,7 +63,7 @@ Every push to `main` deploys to GitHub Pages through `.github/workflows/pages.ym
 ## Changing the words or photos
 
 - Words: edit `content.js` and reload.
-- A new trip: add its photos to `trips` in `tools/photo_picks.json` (each with a `trip` and `stop` key; photos with a caption are the stop's featured prints, the rest appear behind "+ N more photos"), run the photo tool, then add the trip to `TRIPS.list` in `content.js` (newest first: days, stops with the same keys, a postcard). The suitcase gets a luggage tag for it automatically (up to 3 show).
+- A new trip: add its photos to `trips` in `tools/photo_picks.json` (each with a `trip` and `stop` key; photos with a caption are the stop's featured prints, the rest appear behind "+ N more photos"), run the photo tool, then add the trip to `TRIPS.list` in `content.js` (newest first: days, stops with the same keys, a postcard; optional `via`, `passNote`, `theme: "wedding"` and `tag.heart` style the pass, route and luggage tag). A photo without an EXIF date can take `"date"` in `photo_picks.json`. The suitcase gets a luggage tag for it automatically (up to 3 show).
 - Photos: edit `tools/photo_picks.json` (ids are archive file names without extension; `slots` maps `Pic_M01..M10`, `Pic_F01`, `Pic_F02`, `Pic_Phone` in the room), then run `python tools/build_photos.py`. It reads the photo archive in the `3D` workspace (`SweetTingling/`), which is not in this repo.
 - Sources can be JPG, PNG, WebP or iPhone HEIC (HEIC needs `python -m pip install pillow-heif`). Every photo comes out as an EXIF-free JPG (no GPS) in sRGB, with iPhone Display P3 colors converted. A photo that isn't in the archive's `manifest.csv` takes its date from its own EXIF.
 

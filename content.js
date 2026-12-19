@@ -215,6 +215,41 @@ export const TRIPS = {
   pass: { passengers: "Rucci & Sweet Tingling", from: "Home", seat: "next to you", class: "holiday" },
   list: [
     {
+      key: "vilo-prewed-2026",
+      place: "Vilo",
+      region: "pre-wedding shoot",
+      from: "2026-07-05",
+      to: "2026-07-20",
+      by: "heart",
+      via: "💍",
+      theme: "wedding",
+      passNote: "pre-wedding · class: forever",
+      icon: "💍",
+      tag: { color: "#fbf1e7", ink: "#b3283d", sub: "Jul 2026", heart: true },
+      title: "Tied with a red string",
+      intro: "Our pre-wedding day at Vilo: a lake, a tiny house, a white home we pretended was ours, a big tree to dance under, one clear umbrella and a red string between our fingers. The rings came first, of course.",
+      days: [
+        { date: "2026-07-05", title: "The rings", stops: [
+          { key: "rings", icon: "💍", name: "Choosing our rings", note: "A late-night ring hunt, two hands on an escalator and a little gold circle that suddenly made everything real." } ] },
+        { date: "2026-07-20", title: "Our pre-wedding day", stops: [
+          { key: "lakeside", icon: "🌿", name: "Talking by the lake", note: "Striped chairs, a table by the water and the easiest conversation in the world. A few head pats were involved." },
+          { key: "little-house", icon: "🛖", name: "The little house", note: "A tiny house built for two. I went down on one knee, you laughed, and the shutter kept clicking." },
+          { key: "our-home", icon: "🏡", name: "Looking at our future home", note: "We stood in front of the white house and pretended it was ours. Someday we'll have a door of our own to come home to." },
+          { key: "dance", icon: "💃", name: "Dancing under the tree", note: "No music, just the leaves. One hand up, one more twirl, and you in that black dress." },
+          { key: "red-string", icon: "🧵", name: "The red string", note: "They say the people we're meant for are tied to us with an invisible red string. Ours isn't invisible anymore." },
+          { key: "umbrella", icon: "☂️", name: "Under one umbrella", note: "Sun, not rain, but I'll hold the umbrella over you anyway. Today, and every day after." },
+          { key: "grass", icon: "🌱", name: "Face to face on the grass", note: "Knees touching, laughing at nothing, talking about everything that comes next." },
+          { key: "props", icon: "🤍", name: "Veil, shoes and lilies", note: "The little things that made the day: your veil, our shoes side by side, calla lilies and the clear umbrella." },
+          { key: "golden-hour", icon: "🌅", name: "Golden hour", note: "The Vilo boat on the lake, the fountain path and the white houses glowing as our day ended." } ] },
+      ],
+      postcard: {
+        photo: "2026-07-20_125540_vilo",
+        front: "Our someday starts here",
+        back: "We practiced forever today: a dance under the tree, a little house for two and a red string I never want to untie. Next stop, the real thing.",
+        sign: "R.",
+      },
+    },
+    {
       key: "banyuwangi-2025",
       place: "Banyuwangi",
       region: "East Java",

@@ -656,6 +656,12 @@ function tagTexture(t, num, aspect) {
   setF();
   while (x.measureText(t.place).width > H * 0.5 && fs > 36) { fs -= 4; setF(); }
   x.fillText(t.place, 0, 4); x.restore();
+  if (t.tag?.heart) {                                                                                  // little heart
+    const hx = W / 2, hy = H - 92, r = 11;
+    x.beginPath(); x.moveTo(hx, hy + r * 1.4);
+    x.bezierCurveTo(hx - r * 2.2, hy, hx - r, hy - r * 1.5, hx, hy - r * 0.4);
+    x.bezierCurveTo(hx + r, hy - r * 1.5, hx + r * 2.2, hy, hx, hy + r * 1.4); x.fill();
+  }
   x.font = "700 22px Quicksand, sans-serif";
   x.fillText((t.tag?.sub || "").toUpperCase(), W / 2, H - 46);
   return rawTex(new THREE.CanvasTexture(c));
@@ -670,19 +676,23 @@ function fmtRange(a, b) {
     : `${dfmt(a, { day: "numeric", month: "short" })} – ${dfmt(b, { day: "numeric", month: "short", year: "numeric" })}`;
 }
 const passHTML = (t, on) => `
-  <button class="pass${on ? " on" : ""}" data-trip="${t.key}">
+  <button class="pass${on ? " on" : ""}${t.theme ? " t-" + t.theme : ""}" data-trip="${t.key}">
     <span class="p-top"><b>boarding pass</b><span>${t.icon || "🧳"} ${esc(t.region || "")}</span></span>
-    <span class="p-route"><span><small>from</small><b>${esc(TRIPS.pass.from)}</b></span><i>${t.by === "plane" ? "✈️" : t.by === "car" ? "🚗" : "🚃"}</i><span><small>to</small><b>${esc(t.place)}</b></span></span>
+    <span class="p-route"><span><small>from</small><b>${esc(TRIPS.pass.from)}</b></span><i>${t.via || (t.by === "plane" ? "✈️" : t.by === "car" ? "🚗" : "🚃")}</i><span><small>to</small><b>${esc(t.place)}</b></span></span>
     <span class="p-meta"><span><small>passengers</small>${esc(TRIPS.pass.passengers)}</span><span><small>dates</small>${fmtRange(t.from, t.to)}</span><span><small>seat</small>${esc(TRIPS.pass.seat)}</span></span>
-    <span class="p-stub"><span class="bars"></span><small>${t.days.length} days · by ${esc(t.by)} · class: ${esc(TRIPS.pass.class)}</small></span>
+    <span class="p-stub"><span class="bars"></span><small>${t.days.length} days · ${t.passNote ? esc(t.passNote) : `by ${esc(t.by)} · class: ${esc(TRIPS.pass.class)}`}</small></span>
   </button>`;
 function routeSVG(t) {
-  const n = t.days.length, W = 320, H = 92;
-  const pts = t.days.map((_, i) => [24 + (i * (W - 48)) / Math.max(1, n - 1), 54 + Math.sin(i * 1.25 + 0.6) * 18]);
+  const W = 320, H = 92, byStop = t.days.length <= 2;
+  const items = byStop
+    ? t.days.flatMap((d) => d.stops.map((st) => ({ attr: `data-stop="${st.key}"`, label: st.name, icon: st.icon })))
+    : t.days.map((d, i) => ({ attr: `data-day="${i}"`, label: `Day ${i + 1}: ${d.title}`, icon: d.stops[0].icon }));
+  const n = items.length;
+  const pts = items.map((_, i) => [24 + (i * (W - 48)) / Math.max(1, n - 1), byStop ? (i % 2 ? 68 : 30) : 54 + Math.sin(i * 1.25 + 0.6) * 18]);
   let d = `M${pts[0][0]},${pts[0][1]}`;
   for (let i = 1; i < n; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], mx = (x0 + x1) / 2; d += ` C${mx},${y0} ${mx},${y1} ${x1},${y1}`; }
-  return `<div class="route"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${d}" /></svg>${t.days.map((day, i) => `
-    <button class="rdot" data-day="${i}" style="left:${((pts[i][0] / W) * 100).toFixed(2)}%;top:${((pts[i][1] / H) * 100).toFixed(2)}%" aria-label="Day ${i + 1}: ${esc(day.title)}"><b>${i + 1}</b><i>${day.stops[0].icon}</i></button>`).join("")}</div>`;
+  return `<div class="route${byStop ? " by-stop" : ""}"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${d}" /></svg>${items.map((it, i) => `
+    <button class="rdot" ${it.attr} style="left:${((pts[i][0] / W) * 100).toFixed(2)}%;top:${((pts[i][1] / H) * 100).toFixed(2)}%" aria-label="${esc(it.label)}"><b>${i + 1}</b><i>${it.icon}</i></button>`).join("")}</div>`;
 }
 function journalHTML(t) {
   const ph = tripPhotos(t.key), idx = new Map(ph.map((p, i) => [p.id, i])), pc = t.postcard;
@@ -702,7 +712,7 @@ function journalHTML(t) {
         for (const p of all) { if (shown.size >= want) break; shown.add(p.id); }
         const more = all.length - shown.size;
         return `
-      <div class="stop">
+      <div class="stop" id="tstop-${s.key}">
         <p class="stop-name"><span>${s.icon}</span>${esc(s.name)}</p>
         <p class="stop-note">${esc(s.note)}</p>
         <div class="prints">${all.map((p) => `
@@ -725,13 +735,15 @@ function initTrips() {
     const t = TRIPS.list.find((x) => x.key === key) || TRIPS.list[0], J = $("#journal");
     pBody.querySelectorAll(".pass").forEach((b) => b.classList.toggle("on", b.dataset.trip === t.key));
     J.innerHTML = journalHTML(t);
+    J.className = t.theme ? "t-" + t.theme : "";
     J.querySelectorAll("[data-lb]").forEach((b) => (b.onclick = () => openLightbox(b.dataset.lb, +b.dataset.i)));
     J.querySelectorAll(".more-btn").forEach((b) => (b.onclick = () => {
       const st = b.closest(".stop"), open = st.classList.toggle("open"), n = +b.dataset.more;
       b.textContent = open ? "show fewer" : `+ ${n} more photo${n > 1 ? "s" : ""}`;
       if (!open) st.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }));
-    J.querySelectorAll(".rdot").forEach((b) => (b.onclick = () => $("#tday-" + b.dataset.day)?.scrollIntoView({ behavior: "smooth", block: "start" })));
+    J.querySelectorAll(".rdot").forEach((b) => (b.onclick = () =>
+      $(b.dataset.stop ? "#tstop-" + b.dataset.stop : "#tday-" + b.dataset.day)?.scrollIntoView({ behavior: "smooth", block: "start" })));
     const pc = $("#postcard");
     if (pc) { pc.onclick = () => pc.classList.toggle("flipped"); pc.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pc.click(); } }; }
     hydrate(J);

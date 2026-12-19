@@ -283,6 +283,490 @@
  ],
  "trips": [
   {
+   "id": "2026-07-05_213834_vilo",
+   "src": "vilo-prewed/IMG_3391.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "Two hands, two rings"
+  },
+  {
+   "id": "2026-07-05_213914_vilo",
+   "src": "vilo-prewed/IMG_3392.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "Ring check on the escalator"
+  },
+  {
+   "id": "2026-07-06_003747_vilo",
+   "src": "vilo-prewed/IMG_3395.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "rings",
+   "caption": "It's real now"
+  },
+  {
+   "id": "2026-07-20_121843_vilo",
+   "src": "vilo-prewed/IMG_E3804.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_121945_vilo",
+   "src": "vilo-prewed/IMG_3805.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "Under the tree by the lake"
+  },
+  {
+   "id": "2026-07-20_121949_vilo",
+   "src": "vilo-prewed/IMG_E3806.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122649_vilo",
+   "src": "vilo-prewed/IMG_3808.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122650_vilo",
+   "src": "vilo-prewed/IMG_3809.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122715_vilo",
+   "src": "vilo-prewed/IMG_3824.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_122857_vilo",
+   "src": "vilo-prewed/IMG_3832.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "A little head pat"
+  },
+  {
+   "id": "2026-07-20_122858_vilo",
+   "src": "vilo-prewed/IMG_3834.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_123320_vilo",
+   "src": "vilo-prewed/IMG_3847.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "The easiest conversation"
+  },
+  {
+   "id": "2026-07-20_123531_vilo",
+   "src": "vilo-prewed/IMG_3853.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124004_vilo",
+   "src": "vilo-prewed/IMG_3859.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124118_vilo",
+   "src": "vilo-prewed/IMG_3863.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": "A stroll with the umbrella"
+  },
+  {
+   "id": "2026-07-20_124126_vilo",
+   "src": "vilo-prewed/IMG_3867.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "lakeside",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124629_vilo",
+   "src": "vilo-prewed/IMG_3879.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124649_vilo",
+   "src": "vilo-prewed/IMG_3883.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124701_vilo",
+   "src": "vilo-prewed/IMG_3885.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124802_vilo",
+   "src": "vilo-prewed/IMG_3894.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124804_vilo",
+   "src": "vilo-prewed/IMG_3895.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124845_vilo",
+   "src": "vilo-prewed/IMG_3899.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Our little house"
+  },
+  {
+   "id": "2026-07-20_124925_vilo",
+   "src": "vilo-prewed/IMG_3903.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_124942_vilo",
+   "src": "vilo-prewed/IMG_3910.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125012_vilo",
+   "src": "vilo-prewed/IMG_3911.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Knock knock, it's me"
+  },
+  {
+   "id": "2026-07-20_125018_vilo",
+   "src": "vilo-prewed/IMG_3914.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125256_vilo",
+   "src": "vilo-prewed/IMG_3916.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125301_vilo",
+   "src": "vilo-prewed/IMG_3918.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": "Down on one knee"
+  },
+  {
+   "id": "2026-07-20_125349_vilo",
+   "src": "vilo-prewed/IMG_3924.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125400_vilo",
+   "src": "vilo-prewed/IMG_3928.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "little-house",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125540_vilo",
+   "src": "vilo-prewed/IMG_3930.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Looking at our future home"
+  },
+  {
+   "id": "2026-07-20_125544_vilo",
+   "src": "vilo-prewed/IMG_3932.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125652_vilo",
+   "src": "vilo-prewed/IMG_3937.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125709_vilo",
+   "src": "vilo-prewed/IMG_3939.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125732_vilo",
+   "src": "vilo-prewed/IMG_3943.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125745_vilo",
+   "src": "vilo-prewed/IMG_3945.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_125900_vilo",
+   "src": "vilo-prewed/IMG_3949.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Home, someday"
+  },
+  {
+   "id": "2026-07-20_130002_vilo",
+   "src": "vilo-prewed/IMG_3951.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": "Right where we belong"
+  },
+  {
+   "id": "2026-07-20_130049_vilo",
+   "src": "vilo-prewed/IMG_3953.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "our-home",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_134713_vilo",
+   "src": "vilo-prewed/IMG_3955.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_134713_vilo-2",
+   "src": "vilo-prewed/IMG_3957.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "No music, just leaves"
+  },
+  {
+   "id": "2026-07-20_134715_vilo",
+   "src": "vilo-prewed/IMG_3959.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "Arms up, hearts full"
+  },
+  {
+   "id": "2026-07-20_134802_vilo",
+   "src": "vilo-prewed/IMG_3971.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "dance",
+   "caption": "One more twirl"
+  },
+  {
+   "id": "2026-07-20_141725_vilo",
+   "src": "vilo-prewed/WRGJ7365.JPG",
+   "trip": "vilo-prewed-2026",
+   "stop": "red-string",
+   "caption": "Connected"
+  },
+  {
+   "id": "2026-07-20_141725_vilo-film",
+   "src": "vilo-prewed/WRGJE7365.JPG",
+   "trip": "vilo-prewed-2026",
+   "stop": "red-string",
+   "caption": "Meant to be",
+   "date": "2026-07-20"
+  },
+  {
+   "id": "2026-07-20_154842_vilo",
+   "src": "vilo-prewed/IMG_3977.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "Our tree"
+  },
+  {
+   "id": "2026-07-20_154848_vilo",
+   "src": "vilo-prewed/IMG_3980.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_154915_vilo",
+   "src": "vilo-prewed/IMG_3981.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "I'll hold the umbrella"
+  },
+  {
+   "id": "2026-07-20_154918_vilo",
+   "src": "vilo-prewed/IMG_3982.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155026_vilo",
+   "src": "vilo-prewed/IMG_3985.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": "Shade for my bride-to-be"
+  },
+  {
+   "id": "2026-07-20_155027_vilo",
+   "src": "vilo-prewed/IMG_3986.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "umbrella",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155708_vilo",
+   "src": "vilo-prewed/IMG_3992.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Laughing on the grass"
+  },
+  {
+   "id": "2026-07-20_155909_vilo",
+   "src": "vilo-prewed/IMG_4002.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_155914_vilo",
+   "src": "vilo-prewed/IMG_4006.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Knees touching, plans growing"
+  },
+  {
+   "id": "2026-07-20_160012_vilo",
+   "src": "vilo-prewed/IMG_4009.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160112_vilo",
+   "src": "vilo-prewed/IMG_4018.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": "Face to face"
+  },
+  {
+   "id": "2026-07-20_160216_vilo",
+   "src": "vilo-prewed/IMG_4020.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "grass",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160804_vilo",
+   "src": "vilo-prewed/IMG_4025.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": "Veil, shoes and lilies"
+  },
+  {
+   "id": "2026-07-20_160833_vilo",
+   "src": "vilo-prewed/IMG_4027.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_160846_vilo",
+   "src": "vilo-prewed/IMG_4028.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "props",
+   "caption": "The clear umbrella"
+  },
+  {
+   "id": "2026-07-20_141815_vilo",
+   "src": "vilo-prewed/IMG_3974.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_162704_vilo",
+   "src": "vilo-prewed/IMG_4029.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The Vilo boat on the lake"
+  },
+  {
+   "id": "2026-07-20_172930_vilo",
+   "src": "vilo-prewed/IMG_4030.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173231_vilo",
+   "src": "vilo-prewed/IMG_4031.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173241_vilo",
+   "src": "vilo-prewed/IMG_4032.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The fountain path"
+  },
+  {
+   "id": "2026-07-20_173411_vilo",
+   "src": "vilo-prewed/IMG_4035.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173432_vilo",
+   "src": "vilo-prewed/IMG_4036.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": ""
+  },
+  {
+   "id": "2026-07-20_173550_vilo",
+   "src": "vilo-prewed/IMG_4037.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "The white house at dusk"
+  },
+  {
+   "id": "2026-07-20_173613_vilo",
+   "src": "vilo-prewed/IMG_4038.HEIC",
+   "trip": "vilo-prewed-2026",
+   "stop": "golden-hour",
+   "caption": "Golden hour, end of a perfect day"
+  },
+  {
    "id": "2025-11-24_114532_bwi",
    "src": "banyuwangi/Train/IMG_E8950.HEIC",
    "trip": "banyuwangi-2025",
@@ -1935,7 +2419,7 @@
   "Pic_F01": "2025-11-29_135116_beach-cafe",
   "Pic_F02": "2026-09-10_wa0070",
   "Pic_Phone": "2026-09-06_wa0001",
-  "Pic_T01": "2025-11-28_163229_bwi",
+  "Pic_T01": "2026-07-20_125301_vilo",
   "Pic_T02": "2025-11-27_061209_bwi"
  }
 }
