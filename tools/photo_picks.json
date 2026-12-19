@@ -281,6 +281,13 @@
    "note": "Green everywhere, and you in the middle of it."
   }
  ],
+ "frames": [
+  {
+   "id": "2025-11-29_135116_beach-cafe",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9941.HEIC",
+   "caption": "beach cafe, Banyuwangi"
+  }
+ ],
  "slots": {
   "Pic_M01": "2023-11-05_005913_selfie-time",
   "Pic_M02": "2024-06-09_214625_selfie-time-2",
@@ -292,7 +299,7 @@
   "Pic_M08": "2026-02-14_191946_canon",
   "Pic_M09": "2024-11-09_195023_votolab-2",
   "Pic_M10": "2024-03-09_191243",
-  "Pic_F01": "2025-11-24_wa0027",
+  "Pic_F01": "2025-11-29_135116_beach-cafe",
   "Pic_F02": "2026-09-10_wa0070",
   "Pic_Phone": "2026-09-06_wa0001"
  }
