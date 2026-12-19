@@ -281,6 +281,1639 @@
    "note": "Green everywhere, and you in the middle of it."
   }
  ],
+ "trips": [
+  {
+   "id": "2025-11-24_114532_bwi",
+   "src": "banyuwangi/Train/IMG_E8950.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-24_120118_bwi",
+   "src": "banyuwangi/Train/IMG_E8961.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": "Tickets, platform, butterflies"
+  },
+  {
+   "id": "2025-11-24_124537_bwi",
+   "src": "banyuwangi/Train/IMG_E8966.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-24_125931_bwi",
+   "src": "banyuwangi/Train/IMG_E8967.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-24_130614_bwi",
+   "src": "banyuwangi/Beach/CNRZ5957.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": "First selfie of the trip"
+  },
+  {
+   "id": "2025-11-24_132138_bwi",
+   "src": "banyuwangi/Beach/DWMH1354.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-24_135101_bwi",
+   "src": "banyuwangi/Beach/EIZS6028.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-24_172654_bwi",
+   "src": "banyuwangi/Train/IMG_E8969.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": "Hours in, still giggling"
+  },
+  {
+   "id": "2025-11-24_194957_bwi",
+   "src": "banyuwangi/Train/IMG_E9243.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": "Train noodles hit different"
+  },
+  {
+   "id": "2025-11-24_225539_bwi",
+   "src": "banyuwangi/Train/IMG_E9253.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "train-in",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_191715_bwi",
+   "src": "banyuwangi/Beach/IMG_8996.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_191755_bwi",
+   "src": "banyuwangi/Beach/IMG_9002.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_191903_bwi",
+   "src": "banyuwangi/Beach/IMG_9013.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_192122_bwi",
+   "src": "banyuwangi/Beach/IMG_9030.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_192156_bwi",
+   "src": "banyuwangi/Beach/IMG_9032.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": "Sea breeze and a shawl"
+  },
+  {
+   "id": "2025-11-25_193242_bwi",
+   "src": "banyuwangi/Seafood Beach/AUKG7680.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_200836_bwi",
+   "src": "banyuwangi/Seafood Beach/AKUV2677.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_201122_bwi",
+   "src": "banyuwangi/Seafood Beach/DGUE5279.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_201134_bwi",
+   "src": "banyuwangi/Seafood Beach/EDPP3815.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": "Over there, the moon. Over here, you."
+  },
+  {
+   "id": "2025-11-25_201215_bwi",
+   "src": "banyuwangi/Seafood Beach/BYZS6032.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_201221_bwi",
+   "src": "banyuwangi/Seafood Beach/CJFD1751.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_201335_bwi",
+   "src": "banyuwangi/Seafood Beach/FPYK3146.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": "Dancing on the sand"
+  },
+  {
+   "id": "2025-11-25_201432_bwi",
+   "src": "banyuwangi/Seafood Beach/BIRP6618.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_202047_bwi",
+   "src": "banyuwangi/Seafood Beach/CMAF8647.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-25_202117_bwi",
+   "src": "banyuwangi/Seafood Beach/EXDS6998.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": "Hand in hand, tide coming in"
+  },
+  {
+   "id": "2025-11-25_202826_bwi",
+   "src": "banyuwangi/Beach/IMG_9264.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "seafood-night",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-26_104857_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9206.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": "Found it: sego tempong"
+  },
+  {
+   "id": "2025-11-26_105357_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9210.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": "Breakfast with a kick"
+  },
+  {
+   "id": "2025-11-26_105444_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9211.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-26_111657_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9213.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-26_111726_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9214.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": "Peace, love and sambal"
+  },
+  {
+   "id": "2025-11-26_111757_bwi",
+   "src": "banyuwangi/Sego Tempong/IMG_9215.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "sego-tempong",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_060602_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_9288.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_060650_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_9292.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_061209_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_9298.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "Umbrella, path, princess"
+  },
+  {
+   "id": "2025-11-27_064842_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9436.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_071406_bwi",
+   "src": "banyuwangi/Bobocabin/DBVL5923.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_071755_bwi",
+   "src": "banyuwangi/Bobocabin/BZHW4365.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "A morning walk through the mist"
+  },
+  {
+   "id": "2025-11-27_071845_bwi",
+   "src": "banyuwangi/Bobocabin/BIFU5910.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093347_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9442.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "That bow, that view"
+  },
+  {
+   "id": "2025-11-27_093351_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9444.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093357_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9445.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093439_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9446.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093549_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_E9458.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093657_bwi",
+   "src": "banyuwangi/Bobocabin/AQKJ4639.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093816_bwi",
+   "src": "banyuwangi/Bobocabin/WBHQ4861.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093825_bwi",
+   "src": "banyuwangi/Bobocabin/XLIP9193.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_093834_bwi",
+   "src": "banyuwangi/Bobocabin/WYSZ0154.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094106_bwi",
+   "src": "banyuwangi/Bobocabin/MECCE8784.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094111_bwi",
+   "src": "banyuwangi/Bobocabin/UCEM0866.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094349_bwi",
+   "src": "banyuwangi/Bobocabin/CDLL7101.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "Leaning on the only tree"
+  },
+  {
+   "id": "2025-11-27_094421_bwi",
+   "src": "banyuwangi/Bobocabin/WJTD3720.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094456_bwi",
+   "src": "banyuwangi/Bobocabin/BIST5339.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094502_bwi",
+   "src": "banyuwangi/Bobocabin/UEWS5178.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094624_bwi",
+   "src": "banyuwangi/Bobocabin/OFRT7992.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "Sitting pretty in the grass"
+  },
+  {
+   "id": "2025-11-27_094655_bwi",
+   "src": "banyuwangi/Bobocabin/QXXV4974.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094657_bwi",
+   "src": "banyuwangi/Bobocabin/UHGA8433.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "Model off duty"
+  },
+  {
+   "id": "2025-11-27_094718_bwi",
+   "src": "banyuwangi/Bobocabin/AQQY7703.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_094721_bwi",
+   "src": "banyuwangi/Bobocabin/WCGO2369.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_095204_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_9424.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-27_122257_bwi",
+   "src": "banyuwangi/Bobocabin/IMG_9440.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "bobocabin",
+   "caption": "Cabin crew"
+  },
+  {
+   "id": "bwi-5fe3ae0f-cb53-4aeb-b703-bdb04d1b6eb1",
+   "src": "banyuwangi/Beach/5FE3AE0F-CB53-4AEB-B703-BDB04D1B6EB1.jpg",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "bwi-img_9204",
+   "src": "banyuwangi/Beach/IMG_9204.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_153932_bwi",
+   "src": "banyuwangi/Beach/IMG_9551.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154028_bwi",
+   "src": "banyuwangi/Beach/IMG_9552.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "The swing by the sea"
+  },
+  {
+   "id": "2025-11-28_154100_bwi",
+   "src": "banyuwangi/Beach/IMG_9554.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154109_bwi",
+   "src": "banyuwangi/Beach/IMG_9558.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154110_bwi",
+   "src": "banyuwangi/Beach/IMG_9559.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154119_bwi",
+   "src": "banyuwangi/Beach/IMG_9563.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154120_bwi",
+   "src": "banyuwangi/Beach/IMG_9564.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154157_bwi",
+   "src": "banyuwangi/Beach/IMG_9566.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154206_bwi",
+   "src": "banyuwangi/Beach/IMG_9571.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154306_bwi",
+   "src": "banyuwangi/Beach/IMG_9573.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154310_bwi",
+   "src": "banyuwangi/Beach/IMG_9574.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154453_bwi",
+   "src": "banyuwangi/Beach/IMG_9589.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154503_bwi",
+   "src": "banyuwangi/Beach/IMG_9592.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154505_bwi",
+   "src": "banyuwangi/Beach/IMG_9593.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154510_bwi",
+   "src": "banyuwangi/Beach/IMG_9597.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154533_bwi",
+   "src": "banyuwangi/Beach/IMG_9598.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Swing champions"
+  },
+  {
+   "id": "2025-11-28_154534_bwi",
+   "src": "banyuwangi/Beach/IMG_9599.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154547_bwi",
+   "src": "banyuwangi/Beach/IMG_9606.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154714_bwi",
+   "src": "banyuwangi/Beach/IMG_9607.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154738_bwi",
+   "src": "banyuwangi/Beach/IMG_9610.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154741_bwi",
+   "src": "banyuwangi/Beach/IMG_9611.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154750_bwi",
+   "src": "banyuwangi/Beach/IMG_9613.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154801_bwi",
+   "src": "banyuwangi/Beach/IMG_9615.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154806_bwi",
+   "src": "banyuwangi/Beach/IMG_9617.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_154809_bwi",
+   "src": "banyuwangi/Beach/IMG_9618.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155005_bwi",
+   "src": "banyuwangi/Beach/IMG_9623.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155020_bwi",
+   "src": "banyuwangi/Beach/IMG_9634.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155056_bwi",
+   "src": "banyuwangi/Beach/IMG_9637.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155057_bwi",
+   "src": "banyuwangi/Beach/IMG_9638.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155206_bwi",
+   "src": "banyuwangi/Beach/IMG_9641.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155234_bwi",
+   "src": "banyuwangi/Beach/IMG_9644.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155238_bwi",
+   "src": "banyuwangi/Beach/IMG_9646.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155242_bwi",
+   "src": "banyuwangi/Beach/IMG_9648.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155249_bwi",
+   "src": "banyuwangi/Beach/IMG_9650.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155311_bwi",
+   "src": "banyuwangi/Beach/IMG_9655.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155355_bwi",
+   "src": "banyuwangi/Beach/IMG_9663.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155357_bwi",
+   "src": "banyuwangi/Beach/IMG_9664.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155414_bwi",
+   "src": "banyuwangi/Beach/IMG_9666.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155417_bwi",
+   "src": "banyuwangi/Beach/IMG_9668.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155421_bwi",
+   "src": "banyuwangi/Beach/IMG_9671.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155423_bwi",
+   "src": "banyuwangi/Beach/IMG_9673.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155424_bwi",
+   "src": "banyuwangi/Beach/AZAL6842.JPG",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Us, the sea and the clouds"
+  },
+  {
+   "id": "2025-11-28_155922_bwi",
+   "src": "banyuwangi/Beach/IMG_9693.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155947_bwi",
+   "src": "banyuwangi/Beach/IMG_9696.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Beach day, white dress"
+  },
+  {
+   "id": "2025-11-28_155948_bwi",
+   "src": "banyuwangi/Beach/IMG_9697.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_155955_bwi",
+   "src": "banyuwangi/Beach/IMG_9700.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160001_bwi",
+   "src": "banyuwangi/Beach/IMG_9701.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160436_bwi",
+   "src": "banyuwangi/Beach/IMG_9712.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160555_bwi",
+   "src": "banyuwangi/Beach/IMG_9719.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160559_bwi",
+   "src": "banyuwangi/Beach/IMG_9720.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160601_bwi",
+   "src": "banyuwangi/Beach/IMG_9721.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_160645_bwi",
+   "src": "banyuwangi/Beach/IMG_9723.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "A shell for you"
+  },
+  {
+   "id": "2025-11-28_160715_bwi",
+   "src": "banyuwangi/Beach/IMG_9724.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161223_bwi",
+   "src": "banyuwangi/Beach/IMG_9744.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161224_bwi",
+   "src": "banyuwangi/Beach/IMG_9745.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161225_bwi",
+   "src": "banyuwangi/Beach/IMG_9746.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161226_bwi",
+   "src": "banyuwangi/Beach/IMG_9747.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161228_bwi",
+   "src": "banyuwangi/Beach/IMG_9749.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161229_bwi",
+   "src": "banyuwangi/Beach/IMG_9750.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161230_bwi",
+   "src": "banyuwangi/Beach/IMG_9752.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161231_bwi",
+   "src": "banyuwangi/Beach/IMG_9753.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_161900_bwi",
+   "src": "banyuwangi/Beach/IMG_9771.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162136_bwi",
+   "src": "banyuwangi/Beach/IMG_9780.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162154_bwi",
+   "src": "banyuwangi/Beach/IMG_9781.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162549_bwi",
+   "src": "banyuwangi/Beach/IMG_9806.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162606_bwi",
+   "src": "banyuwangi/Beach/IMG_9812.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162606_bwi-2",
+   "src": "banyuwangi/Beach/IMG_9813.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_162849_bwi",
+   "src": "banyuwangi/Beach/IMG_9814.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163025_bwi",
+   "src": "banyuwangi/Beach/IMG_9815.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163220_bwi",
+   "src": "banyuwangi/Beach/IMG_9817.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163229_bwi",
+   "src": "banyuwangi/Beach/IMG_9832.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Wind in her dress"
+  },
+  {
+   "id": "2025-11-28_163233_bwi",
+   "src": "banyuwangi/Beach/IMG_9839.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163351_bwi",
+   "src": "banyuwangi/Beach/IMG_9840.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163352_bwi",
+   "src": "banyuwangi/Beach/IMG_9843.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163420_bwi",
+   "src": "banyuwangi/Beach/IMG_9846.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163615_bwi",
+   "src": "banyuwangi/Beach/IMG_9852.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163629_bwi",
+   "src": "banyuwangi/Beach/IMG_9853.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163740_bwi",
+   "src": "banyuwangi/Beach/IMG_9867.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Golden-hour walk"
+  },
+  {
+   "id": "2025-11-28_163752_bwi",
+   "src": "banyuwangi/Beach/IMG_9870.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_163802_bwi",
+   "src": "banyuwangi/Beach/IMG_9871.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_165329_bwi",
+   "src": "banyuwangi/Beach/IMG_9888.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_165703_bwi",
+   "src": "banyuwangi/Beach/IMG_9892.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_165830_bwi",
+   "src": "banyuwangi/Beach/IMG_9893.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": "Instax on the sand"
+  },
+  {
+   "id": "2025-11-28_165920_bwi",
+   "src": "banyuwangi/Beach/IMG_9895.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_192050_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9905.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_192117_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9906.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_192127_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9910.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": "After-beach glow"
+  },
+  {
+   "id": "2025-11-28_192627_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9915.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_193607_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9916.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": "Iced coffee, sandy toes"
+  },
+  {
+   "id": "2025-11-28_194049_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9919.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_204659_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9920.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-28_204708_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9921.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "cafe-after-beach",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_114952_bwi",
+   "src": "banyuwangi/Cafe After Beach/IMG_9929.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "dessert",
+   "caption": "Back the next morning for dessert"
+  },
+  {
+   "id": "2025-11-29_134801_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9934.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_134813_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9935.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Croissant with a view"
+  },
+  {
+   "id": "2025-11-29_134917_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9937.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_135034_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9938.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_135117_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9942.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_135120_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9944.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_135438_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9946.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140114_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9953.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140121_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9958.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140123_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9960.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140137_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9967.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140306_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9974.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_140400_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9982.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Head pats, as usual"
+  },
+  {
+   "id": "2025-11-29_140417_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_9992.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142002_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0034.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142004_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0035.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142018_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0044.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142024_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0046.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142034_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0047.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142234_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0051.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142254_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0057.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Pink shirt, pink cheeks"
+  },
+  {
+   "id": "2025-11-29_142302_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0060.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142308_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0061.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142329_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0063.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142331_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0064.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_142953_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0083.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143011_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0084.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143131_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0085.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143201_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0098.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143414_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0113.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143422_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0117.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Palms and a pink girl"
+  },
+  {
+   "id": "2025-11-29_143759_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0126.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_143824_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0127.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144642_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0135.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144646_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0137.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144656_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0139.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144706_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0144.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144843_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0152.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Under the coconut tree"
+  },
+  {
+   "id": "2025-11-29_144845_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0153.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144856_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0157.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144900_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0159.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_144903_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0161.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145049_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0167.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145053_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0169.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145059_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0171.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145103_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0173.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145321_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0178.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145322_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0179.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145332_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0181.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145334_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0182.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145337_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0184.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145346_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0185.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145355_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0191.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145359_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0194.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145454_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0203.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145458_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0204.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145507_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0207.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145509_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0208.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145629_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0216.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145637_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0217.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145641_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0220.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145715_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0223.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": "Sit, smile, sea"
+  },
+  {
+   "id": "2025-11-29_145723_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0225.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145736_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0229.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145746_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0234.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_145752_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0237.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_150158_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0247.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_150230_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0249.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_151040_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0251.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_151413_bwi",
+   "src": "banyuwangi/Beach Cafetaria/IMG_0256.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "beach-cafetaria",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_215946_bwi",
+   "src": "banyuwangi/Train/IMG_0264.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": "The fancy train home"
+  },
+  {
+   "id": "2025-11-29_215957_bwi",
+   "src": "banyuwangi/Train/IMG_0265.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_220206_bwi",
+   "src": "banyuwangi/Train/IMG_0266.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_220222_bwi",
+   "src": "banyuwangi/Train/IMG_0267.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": "Window seat, prettiest view"
+  },
+  {
+   "id": "2025-11-29_220252_bwi",
+   "src": "banyuwangi/Train/IMG_0268.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": ""
+  },
+  {
+   "id": "2025-11-29_220415_bwi",
+   "src": "banyuwangi/Train/IMG_0269.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "night-train",
+   "caption": "One last coffee"
+  },
+  {
+   "id": "2025-11-30_075031_bwi",
+   "src": "banyuwangi/Train/IMG_0273.HEIC",
+   "trip": "banyuwangi-2025",
+   "stop": "home",
+   "caption": "Home again, sleepy and happy"
+  }
+ ],
  "frames": [
   {
    "id": "2025-11-29_135116_beach-cafe",
@@ -301,6 +1934,8 @@
   "Pic_M10": "2024-03-09_191243",
   "Pic_F01": "2025-11-29_135116_beach-cafe",
   "Pic_F02": "2026-09-10_wa0070",
-  "Pic_Phone": "2026-09-06_wa0001"
+  "Pic_Phone": "2026-09-06_wa0001",
+  "Pic_T01": "2025-11-28_163229_bwi",
+  "Pic_T02": "2025-11-27_061209_bwi"
  }
 }

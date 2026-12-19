@@ -8,12 +8,13 @@ export const SITE = {
 };
 
 // Order of the sections (top menu, prev / next, arrow keys).
-export const ORDER = ["home", "moments", "mirror", "booth", "lookbook", "garden", "tea", "reasons", "letter"];
+export const ORDER = ["home", "moments", "trips", "mirror", "booth", "lookbook", "garden", "tea", "reasons", "letter"];
 
 // node = the clickable group in the 3D room (Click_<Name> in the Blender script).
 export const SECTIONS = {
   home: { node: "Click_Home", icon: "💗", label: "Welcome", eyebrow: "a little room made of us", title: "Hello, Sweet Tingling" },
   moments: { node: "Click_Moments", icon: "📸", label: "Moments", eyebrow: "polaroids on a string of fairy lights", title: "Our Little Moments" },
+  trips: { node: "Click_Trips", icon: "🧳", label: "Trips", eyebrow: "a suitcase full of getaways", title: "Our Getaways" },
   mirror: { node: "Click_Mirror", icon: "🪞", label: "Mirror", eyebrow: "the mirror only tells the truth", title: "Mirror, Mirror" },
   booth: { node: "Click_Booth", icon: "🎀", label: "Photobooth", eyebrow: "smile, sayang", title: "Sweet Photobooth" },
   lookbook: { node: "Click_Lookbook", icon: "👗", label: "Lookbook", eyebrow: "vol. 1 · every look a favorite", title: "Her Lookbook" },
@@ -27,6 +28,7 @@ export const HOME = {
   intro: "This room was made for you, one petal, one photo, one word at a time. Everything in here glows because you do.",
   explore: [
     ["moments", "the polaroids over the bed hold our moments"],
+    ["trips", "the suitcases by the bed remember our getaways"],
     ["mirror", "the mirror remembers your prettiest days"],
     ["booth", "the ring light opens a real photobooth, just for you"],
     ["lookbook", "the clothing rack keeps your lookbook"],
@@ -202,5 +204,52 @@ export const TEA = {
     "What's one wish you haven't told me yet?",
     "What makes a day feel like a good day to you?",
     "If this room had one more corner, what should it be?",
+  ],
+};
+
+// Trips: the suitcases by the bed. Newest trip first; each one gets a luggage tag on the suitcase (up to 3 show).
+// Photos come from photo_picks.json "trips" (each photo has trip + stop keys that match the keys below).
+export const TRIPS = {
+  lead: "Every getaway gets a tag on the suitcase. Pick a boarding pass and we'll walk through it again, day by day.",
+  more: "More stamps to collect. Where to next, sayang?",
+  pass: { passengers: "Rucci & Sweet Tingling", from: "Home", seat: "next to you", class: "holiday" },
+  list: [
+    {
+      key: "banyuwangi-2025",
+      place: "Banyuwangi",
+      region: "East Java",
+      from: "2025-11-24",
+      to: "2025-11-30",
+      by: "train",
+      icon: "🌊",
+      tag: { color: "#f6c9d6", ink: "#b4577a", sub: "Nov 2025" },
+      title: "Sea, mist and sambal",
+      intro: "Seven days at the eastern tip of Java: a long train ride, a swing by the sea, a misty morning in the hills and far too many photos of you. No regrets.",
+      days: [
+        { date: "2025-11-24", title: "All aboard", stops: [
+          { key: "train-in", icon: "🚃", name: "The long train ride", note: "A whole day on the train, and somehow it went by fast. Noodles, naps and your head on my shoulder." } ] },
+        { date: "2025-11-25", title: "Seafood by the sea", stops: [
+          { key: "seafood-night", icon: "🦐", name: "Dinner on the dark sand", note: "Grilled seafood, then a walk along the water at night. You danced, and the sea kept time." } ] },
+        { date: "2025-11-26", title: "Breakfast that slaps", stops: [
+          { key: "sego-tempong", icon: "🌶️", name: "Sego tempong", note: "Rice, greens and a sambal so hot it feels like a slap. It did. We loved it anyway." } ] },
+        { date: "2025-11-27", title: "Into the mist", stops: [
+          { key: "bobocabin", icon: "🏕️", name: "Bobocabin morning", note: "Up before the sun for the mist on the hills. You turned a field of cabins into a photo shoot." } ] },
+        { date: "2025-11-28", title: "Swing by the sea", stops: [
+          { key: "beach", icon: "🏖️", name: "The beach with the swing", note: "Boats, clouds rolling in, sand everywhere. My favorite afternoon of the whole trip." },
+          { key: "cafe-after-beach", icon: "☕", name: "Coffee after the beach", note: "Salty hair, iced coffee and that soft glow after a long day in the sun." } ] },
+        { date: "2025-11-29", title: "Palms, then the train home", stops: [
+          { key: "dessert", icon: "🍨", name: "Dessert, round two", note: "We liked that café so much we went back the next morning." },
+          { key: "beach-cafetaria", icon: "🌴", name: "Lunch under the palms", note: "Palm trees, a sea breeze and croissants. You in pink, me with the camera." },
+          { key: "night-train", icon: "🌙", name: "The night train", note: "The comfy train home. Window seat for you, of course." } ] },
+        { date: "2025-11-30", title: "Home again", stops: [
+          { key: "home", icon: "🏡", name: "Back home", note: "Sleepy, sun-kissed and already missing it." } ] },
+      ],
+      postcard: {
+        photo: "2025-11-28_165830_bwi",
+        front: "Greetings from Banyuwangi",
+        back: "Wish you were here? You were, and that was the whole point. Next trip, you pick the place.",
+        sign: "R.",
+      },
+    },
   ],
 };
